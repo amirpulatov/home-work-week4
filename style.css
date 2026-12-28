@@ -198,3 +198,27 @@ color: white;
 font-family: 'Times New Roman', serif;
 font-size: 42px;
 }
+
+
+.container5 {
+    margin-top: 200px;
+    width: 1200px;
+    height: 550px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    padding: 10px;
+    background-color: white;
+    flex-shrink: 0;
+}
+.container5 .box2 {
+    grid-auto-flow: row;
+    grid-auto-rows: 1fr;
+}
+.container5 .box2 p {
+    height: auto;
+    align-items: flex-start;
+    padding-top: 8px;
+    background-color: #ffd700;
+    font-size: 14px;
+}
