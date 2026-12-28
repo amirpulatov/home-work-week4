@@ -174,3 +174,27 @@ grid-column: 1 / 4;
 grid-row: 4 / 5;
 border: 2px solid black;
 }
+
+.container4 {
+width: 1200px;
+display: grid;
+gap: 10px;
+padding: 10px;
+background-color: white;
+}
+.box2 {
+display: grid;
+grid-auto-flow: column;
+grid-auto-columns: 1fr;
+gap: 10px;
+}
+.box2 p {
+height: 75px;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color:#f1b647;
+color: white;
+font-family: 'Times New Roman', serif;
+font-size: 42px;
+}
